@@ -25,10 +25,6 @@ Dicionários
 
 Funções
 
-Exercícios de lógica e problemas práticos
-
-(Assim que você mandar os exercícios, atualizo essa sessão com temas específicos.)
-
 ## 🧠 Tecnologias Utilizadas
 
 Python
